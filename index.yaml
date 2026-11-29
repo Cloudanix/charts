@@ -2,7 +2,46 @@ apiVersion: v1
 entries:
   cloudanix:
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.714772-08:00"
+    created: "2026-11-29T15:54:16.979374-08:00"
+    dependencies:
+    - condition: falco.enabled
+      name: falco
+      repository: https://falcosecurity.github.io/charts
+      version: 9.2.2
+    - condition: cilium.enabled
+      name: cilium
+      repository: https://helm.cilium.io/
+      version: 1.18.1
+    - alias: ciliumOke
+      condition: ciliumOke.enabled
+      name: cilium
+      repository: https://helm.cilium.io/
+      version: 1.18.1
+    description: Helm Chart to deploy Container Security Services provided by Cloudanix
+      (Runtime Threat Detection + Network Monitoring)
+    digest: 51b44e590592a9e66a545deb2f9bc715cf376541e3d3c7677c022abb48cc13f4
+    home: https://www.cloudanix.com/cwpp
+    icon: https://storage.googleapis.com/cloudanix-app-assets/logo.png
+    keywords:
+    - CWPP
+    - Container Workload Protection
+    - Kubernetes Security
+    - Container Security
+    - Kubernetes Event Monitoring
+    - Network Monitoring
+    - Flow Export
+    maintainers:
+    - email: purusottam@cloudanix.com
+      name: Purusottam Mupunu
+    name: cloudanix
+    sources:
+    - https://cloudanix.github.io/charts/
+    type: application
+    urls:
+    - cloudanix-2.4.7.tgz
+    version: 2.4.7
+  - apiVersion: v2
+    created: "2026-11-29T15:54:16.963475-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -41,7 +80,7 @@ entries:
     - cloudanix-2.4.6.tgz
     version: 2.4.6
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.698288-08:00"
+    created: "2026-11-29T15:54:16.947506-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -80,7 +119,7 @@ entries:
     - cloudanix-2.4.5.tgz
     version: 2.4.5
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.682282-08:00"
+    created: "2026-11-29T15:54:16.931128-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -114,7 +153,7 @@ entries:
     - cloudanix-2.4.4.tgz
     version: 2.4.4
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.666429-08:00"
+    created: "2026-11-29T15:54:16.914772-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -148,7 +187,7 @@ entries:
     - cloudanix-2.4.3.tgz
     version: 2.4.3
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.649622-08:00"
+    created: "2026-11-29T15:54:16.898606-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -182,7 +221,7 @@ entries:
     - cloudanix-2.4.2.tgz
     version: 2.4.2
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.633168-08:00"
+    created: "2026-11-29T15:54:16.882877-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -216,7 +255,7 @@ entries:
     - cloudanix-2.4.1.tgz
     version: 2.4.1
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.61747-08:00"
+    created: "2026-11-29T15:54:16.86643-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -250,7 +289,7 @@ entries:
     - cloudanix-2.2.0.tgz
     version: 2.2.0
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.602028-08:00"
+    created: "2026-11-29T15:54:16.850367-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -284,7 +323,7 @@ entries:
     - cloudanix-2.1.4.tgz
     version: 2.1.4
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.586229-08:00"
+    created: "2026-11-29T15:54:16.834881-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -318,7 +357,7 @@ entries:
     - cloudanix-2.1.3.tgz
     version: 2.1.3
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.570302-08:00"
+    created: "2026-11-29T15:54:16.819103-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -352,7 +391,7 @@ entries:
     - cloudanix-2.1.2.tgz
     version: 2.1.2
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.554521-08:00"
+    created: "2026-11-29T15:54:16.803702-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -386,7 +425,7 @@ entries:
     - cloudanix-2.1.1.tgz
     version: 2.1.1
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.538706-08:00"
+    created: "2026-11-29T15:54:16.788648-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -420,7 +459,7 @@ entries:
     - cloudanix-2.0.9.tgz
     version: 2.0.9
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.522668-08:00"
+    created: "2026-11-29T15:54:16.773168-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -454,7 +493,7 @@ entries:
     - cloudanix-2.0.8.tgz
     version: 2.0.8
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.507674-08:00"
+    created: "2026-11-29T15:54:16.757458-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -488,7 +527,7 @@ entries:
     - cloudanix-2.0.7.tgz
     version: 2.0.7
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.492256-08:00"
+    created: "2026-11-29T15:54:16.742359-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -522,7 +561,7 @@ entries:
     - cloudanix-2.0.6.tgz
     version: 2.0.6
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.476877-08:00"
+    created: "2026-11-29T15:54:16.725658-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -556,7 +595,7 @@ entries:
     - cloudanix-2.0.5.tgz
     version: 2.0.5
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.461971-08:00"
+    created: "2026-11-29T15:54:16.710134-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -590,7 +629,7 @@ entries:
     - cloudanix-2.0.4.tgz
     version: 2.0.4
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.446533-08:00"
+    created: "2026-11-29T15:54:16.694932-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -624,7 +663,7 @@ entries:
     - cloudanix-2.0.3.tgz
     version: 2.0.3
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.431492-08:00"
+    created: "2026-11-29T15:54:16.679351-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -658,7 +697,7 @@ entries:
     - cloudanix-2.0.2.tgz
     version: 2.0.2
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.417048-08:00"
+    created: "2026-11-29T15:54:16.663836-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -692,7 +731,7 @@ entries:
     - cloudanix-2.0.1.tgz
     version: 2.0.1
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.402191-08:00"
+    created: "2026-11-29T15:54:16.648859-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -726,7 +765,7 @@ entries:
     - cloudanix-2.0.0.tgz
     version: 2.0.0
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.387332-08:00"
+    created: "2026-11-29T15:54:16.633788-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -760,7 +799,7 @@ entries:
     - cloudanix-1.1.0.tgz
     version: 1.1.0
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.372805-08:00"
+    created: "2026-11-29T15:54:16.618947-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -794,7 +833,7 @@ entries:
     - cloudanix-1.0.5.tgz
     version: 1.0.5
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.357673-08:00"
+    created: "2026-11-29T15:54:16.603864-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -828,7 +867,7 @@ entries:
     - cloudanix-1.0.4.tgz
     version: 1.0.4
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.342675-08:00"
+    created: "2026-11-29T15:54:16.588588-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -862,7 +901,7 @@ entries:
     - cloudanix-1.0.3.tgz
     version: 1.0.3
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.326708-08:00"
+    created: "2026-11-29T15:54:16.573769-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -896,7 +935,7 @@ entries:
     - cloudanix-1.0.2.tgz
     version: 1.0.2
   - apiVersion: v2
-    created: "2026-11-26T14:14:33.310644-08:00"
+    created: "2026-11-29T15:54:16.557717-08:00"
     dependencies:
     - condition: falco.enabled
       name: falco
@@ -929,4 +968,4 @@ entries:
     urls:
     - cloudanix-1.0.1.tgz
     version: 1.0.1
-generated: "2026-11-26T14:14:33.290472-08:00"
+generated: "2026-11-29T15:54:16.539538-08:00"
